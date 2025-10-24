@@ -1,0 +1,25 @@
+{
+  "personnes": [
+    {
+      "id": 1,
+      "lastname": "Geerts",
+      "firstname": "Quentin",
+      "birthdate": "1996-04-03",
+      "pets": [
+        {
+          "name": "Noirau",
+          "animal": "Chat",
+          "birthdate": "2020-09-02",
+          "color": "noir"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "lastname": "Brodzinski",
+      "firstname": "Bathélemy",
+      "birthdate": "2002-06-24",
+      "pets": []
+    }
+  ]
+}

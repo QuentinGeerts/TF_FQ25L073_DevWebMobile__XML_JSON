@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- 
+  Réalisez un document XML représentant une liste de livres.
+  Chaque livre a un titre, un auteur (juste le nom/prénom), un genre et une date de publication.
+  Extra : Si le livre est le 2ième d’une série, on doit pouvoir retrouver le premier.
+-->
+
+<livres>
+
+  <livre id="1">
+    <titre>Les fourmis</titre>
+    <auteur>
+      <nom>Werber</nom>
+      <prenom>Bernard</prenom>
+    </auteur>
+    <genre>Science-Fiction</genre>
+    <datePublication>1992-09-26</datePublication>
+  </livre>
+
+  <livre id="2">
+    <titre>L'épée de vérité</titre>
+    <auteur>
+      <nom>Goodkind</nom>
+      <prenom>Terry</prenom>
+    </auteur>
+    <genre>Fantaisie</genre>
+    <datePublication>2003-02-10</datePublication>
+  </livre>
+
+  <livre id="3">
+    <titre>Les fourmis - Tome 2</titre>
+    <auteur>
+      <nom>Werber</nom>
+      <prenom>Bernard</prenom>
+    </auteur>
+    <genre>Science-Fiction</genre>
+    <datePublication>2003-06-06</datePublication>
+    <serie>
+      <livreReference idRef="1" />
+      <position>2</position>
+    </serie>
+  </livre>
+
+</livres>
